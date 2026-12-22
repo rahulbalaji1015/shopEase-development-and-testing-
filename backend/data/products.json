@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "Updated Laptop",
+    "description": "High performance laptop for developers",
+    "price": 60000,
+    "category": "Electronics",
+    "image": "https://placehold.co/400x300?text=Laptop",
+    "stock": 8
+  },
+  {
+    "id": 2,
+    "name": "Wireless Mouse",
+    "description": "Ergonomic wireless mouse",
+    "price": 1200,
+    "category": "Accessories",
+    "image": "https://placehold.co/400x300?text=Mouse",
+    "stock": 25
+  },
+  {
+    "id": 3,
+    "name": "Mechanical Keyboard",
+    "description": "RGB mechanical keyboard",
+    "price": 3500,
+    "category": "Accessories",
+    "image": "https://placehold.co/400x300?text=Keyboard",
+    "stock": 15
+  },
+  {
+    "id": 4,
+    "name": "Headphones",
+    "description": "Noise cancelling headphones",
+    "price": 4500,
+    "category": "Electronics",
+    "image": "https://placehold.co/400x300?text=Headphones",
+    "stock": 20
+  },
+  {
+    "name": "Smart Watch",
+    "description": "Fitness tracking smartwatch",
+    "price": 2999,
+    "category": "Electronics",
+    "image": "https://placehold.co/400x300?text=Watch",
+    "stock": 12
+  }
+]
