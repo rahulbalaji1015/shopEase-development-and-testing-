@@ -96,3 +96,73 @@ Start the frontend using the script configured in frontend/package.json.
 ## License
 
 Add your chosen license before distributing the project.
+
+## Running ShopEase with Docker
+
+### Docker Prerequisites
+
+- Docker Desktop installed and running.
+- Docker Compose available.
+
+### Start the application
+
+From the project root, execute:
+
+```bash
+docker compose build
+docker compose up -d
+```
+
+### Access the application
+
+| Service | URL |
+| --- | --- |
+| Frontend | <http://localhost:5173> |
+| Backend Health | <http://localhost:5000/api/health> |
+| Products API | <http://localhost:5000/api/products> |
+| Orders API | <http://localhost:5000/api/orders> |
+
+### Useful Docker commands
+
+Check running containers:
+
+```bash
+docker compose ps
+```
+
+View application logs:
+
+```bash
+docker compose logs -f
+```
+
+Stop containers:
+
+```bash
+docker compose down
+```
+
+Restart containers:
+
+```bash
+docker compose restart
+```
+
+Rebuild images:
+
+```bash
+docker compose build --no-cache
+docker compose up -d
+```
+
+### Persistent Data
+
+ShopEase uses a Docker named volume called `shopease_data` to preserve JSON-based product and order data.
+
+To preserve data, avoid:
+
+```bash
+docker compose down -v
+```
+
+This command removes the named volume.
